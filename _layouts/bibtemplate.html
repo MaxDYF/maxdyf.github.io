@@ -42,6 +42,9 @@
       {% elsif entry.doi %}
       <a href="https://doi.org/{{ entry.doi }}" target="_blank" rel="noopener" class="btn-pill btn-doi">DOI</a>
       {% endif %}
+      {% if entry.project %}
+      <a href="{{ entry.project | escape }}" target="_blank" rel="noopener" class="btn-pill btn-website">Project</a>
+      {% endif %}
       <button class="btn-pill btn-bib" data-toggle-target="bib-{{ entry.key }}">BIB</button>
       {% if entry.abstract %}<button class="btn-pill btn-abstract" data-toggle-target="abs-{{ entry.key }}">Abstract</button>{% endif %}
     </div>
